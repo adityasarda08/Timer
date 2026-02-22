@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #ececec;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app {
+  width: 420px;
+  background: linear-gradient(#1c1c24, #1a1a22);
+  padding: 30px;
+  border-radius: 12px;
+  color: white;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* INPUT */
+.input-section {
+  background: #2c2c3a;
+  padding: 12px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+}
+
+.input-section input {
+  width: 45px;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid white;
+  color: white;
+  text-align: center;
+  font-size: 16px;
+}
+
+.input-section input::placeholder {
+  color: #aaa;
+}
+
+.input-section button {
+  background: #f4f94d;
+  border: none;
+  padding: 5px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+/* CURRENT TIMERS */
+.current-label {
+  margin: 20px auto;
+  background: #3a3a3a;
+  width: fit-content;
+  padding: 6px 18px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+/* TIMER LIST */
+#timers {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.timer {
+  background: #2c2c3a;
+  padding: 15px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.timer span {
+  font-size: 18px;
+}
+
+.timer button {
+  background: #f4f94d;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+/* TIMER ENDED */
+.timer-ended {
+  background: #f4f94d;
+  color: black;
+}
+
+.timer-ended button {
+  background: #2c2c3a;
+  color: white;
+}
+
+/* EMPTY TEXT */
+#emptyText {
+  text-align: center;
+  font-size: 14px;
+  color: #aaa;
+}
